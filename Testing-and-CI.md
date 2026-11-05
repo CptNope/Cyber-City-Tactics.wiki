@@ -36,6 +36,7 @@ Every test loads the real game scripts. Headless tests run in Node with a stubbe
 | `robust.test.js` | headless | 34 | The audit fixes: corrupt saves, "Not yet", side-job gear lock, haul once per knockdown, runner 2 drops, online message checks. |
 | `screen.test.js` | headless | 20 | Full-screen fitting on every screen shape, and every campaign district still playable at every view width (wave triggers must stay reachable when the view is wider than 480). |
 | `sets.test.js` | headless | 29 | Maker sets, cyberdecks and the four active skills, and saving the deck and the ★ choice. |
+| `shaman.test.js` | headless | 20 | The Shaman tree: hexes, withering, spirit kin, ward totems and the Totem, the wild call and the spirit walk. |
 | `shop.test.js` | headless | 41 | The bigger party bag and selling gear at every store counter. |
 | `sidejob.test.js` | headless | 18 | Juno's side jobs in the campaign (modes/jobs.js). |
 | `skills-gear.test.js` | headless | 35 | Skill trees, new weapons and armor, affixes, and save migration. |
@@ -43,7 +44,7 @@ Every test loads the real game scripts. Headless tests run in Node with a stubbe
 | `sprawl-coop.test.js` | headless | 5 | Two runners clear a Sprawl building together (bot; can occasionally lose a fight). |
 | `sprawl.test.js` | headless | 28 | The Sprawl. |
 | `stealth.test.js` | headless | 46 | Drone stealth jobs (modes/stealth.js). |
-| `story.test.js` | headless | 37 | Story scenes (open, boss, skip, once per run), music moods, motion, contrast and colour-blind settings, key remapping and the double-tap heavy blow. |
+| `story.test.js` | headless | 42 | Story scenes (open, boss, skip, once per run), music moods, motion, contrast and colour-blind settings, key remapping and the double-tap heavy blow. |
 | `streetfights.test.js` | headless | 33 | Street weapons, foes who carry and fetch them, wall bounces and juggles, mercy, runners and boss taunts. |
 | `streetfoes.test.js` | headless | 17 | Foes who fight like the runners. |
 | `timing.test.js` | headless | 27 | The frame loop. |
